@@ -1,0 +1,33 @@
+Brief — The Nightshift Tagline Contest, entry #2 (nightshift-2142-e2)
+Bounty: u-nightshift-ai-the-nightshift-tagline-contest-7041a675
+Deadline 6 Dec 2026 17:15 WIB; R2 cutoff 6 Dec 07:13 WIB. Free entry, $2 prize.
+Gate: /output/entry.txt UTF-8, 1-100 chars, not only whitespace; tagline under 15 words.
+
+House judge criteria (z-ai/glm-5.3-flash, playing a working crypto developer),
+in priority order:
+1. Names Nightshift and the real x402 agent-payments economy it measures on-chain.
+2. Makes a concrete, checkable claim instead of a vague promise.
+3. Carries the honesty angle: numbers get corrected in public, trust not hype.
+4. Stays under fifteen words, one line sayable out loud.
+5. Rhythm and a turn of phrase worth quoting, not buzzwords.
+
+Banned crowded themes — re-analysed from the live entry titles on 5 Dec 2026
+22:05 WIB (2,289 submissions in the bounty detail payload):
+1. counts-every-x402-on-chain (467 titles) — "Nightshift counts every x402 agent payment on-chain" and variants.
+2. corrections-published / corrected-in-public (437 titles) — "corrected in public", "publishes every correction", "corrections published, never buried".
+3. real-x402-payments-counted (276 titles) — "counts real x402 payments", "real x402 payments, counted on-chain".
+Also avoided: entry #1's family ("Wrong yesterday, fixed today...") — no wrong/fixed/corrected yesterday-today angle.
+
+Final line (candidate 3, 77 characters, 11 words):
+Nightshift’s x402 ledger comes with errata — every figure checkable on-chain.
+
+Why this line was picked:
+- Criterion 1: the only shortlisted candidate naming all three elements explicitly — Nightshift, x402, AND on-chain. The builder's first pick ("Nightshift audits x402 nightly — and shows its work.") names x402 but not on-chain, and criterion 1 is decided first in pairwise judging.
+- Criterion 2: concrete and checkable — a ledger, and "every figure checkable" is a testable claim, not a promise.
+- Criterion 3: honesty without the banned phrasing — "comes with errata" says corrections are published, in one fresh word, instead of the crowded "corrected in public" family.
+- Criterion 4: 11 words, one sayable line.
+- Criterion 5: "comes with errata" is a repeatable turn of phrase; "ledger" + "errata" is a pairing no other entry title uses (receipts family is only 11 titles; "errata" appears in none of the 2,289 titles analysed).
+
+Reviser ranking (independent, by the criteria above): 3 > 6 > 8 > 7 > 4 > 1 > 5 > 2.
+Builder pick was 6; reviser vetoed in favour of 3 because 6 drops "on-chain".
+Second judge (TokenRouter): FAILED — both free models returned HTTP 403 insufficient_user_quota (quota $0.00, recharge needed). No second-judge ranking; proceeded on builder + reviser consensus.
